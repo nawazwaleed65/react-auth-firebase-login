@@ -1,5 +1,4 @@
 
-```markdown
 # React Firebase User Auth Login
 
 A React application implementing **Firebase Authentication** with full user management. Features include email/password login and signup, Google login, password reset, protected routes, and a simple book management interface.
